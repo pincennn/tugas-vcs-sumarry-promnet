@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summary Version Control System (VCS)</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+        <h1>Version Control System (VCS) Summary</h1>
+        
+        <p><strong>Version Control System (VCS)</strong> adalah sistem perangkat lunak yang merekam perubahan pada satu atau sekumpulan file dari waktu ke waktu. Hal ini memungkinkan pengguna untuk kembali ke versi tertentu dari proyek mereka di kemudian hari. VCS sangat krusial dalam lingkungan pengembangan modern untuk memfasilitasi kolaborasi dan manajemen proyek.</p>
+        
+        <hr>
+
+        <h2>Pentingnya Menggunakan VCS</h2>
+        
+        <ul>
+            <li>Pelacakan Riwayat (History Tracking): VCS mencatat setiap modifikasi pada kode, termasuk siapa yang membuat perubahan, kapan, dan mengapa (melalui pesan commit).</li>
+            <li>Pemulihan (Restoration): Jika terjadi bug atau kesalahan fatal, proyek dapat dengan mudah dikembalikan (roll back) ke keadaan stabil sebelumnya.</li>
+            <li>Kolaborasi Tim: Memungkinkan banyak pengembang untuk bekerja secara simultan pada basis kode yang sama tanpa saling menimpa pekerjaan.</li>
+            <li>Percabangan (Branching): Menyediakan lingkungan terisolasi (sandbox) untuk mengembangkan fitur baru atau perbaikan (bug fixes) tanpa memengaruhi kode utama (production code).</li>
+        </ul>
+
+        <hr>
+
+        <h2>Mengenal Git: DVCS Paling Populer</h2>
+        
+        <p><strong>Git</strong> adalah VCS terdistribusi (<strong>Distributed Version Control System - DVCS</strong>) yang paling banyak digunakan saat ini. Dalam DVCS, setiap pengembang tidak hanya mengambil salinan kerja terbaru, tetapi juga **salinan lengkap dari seluruh riwayat repositori**.</p>
+
+        <h3>Konsep Dasar dalam Git</h3>
+        <dl>
+            <dt>Repository (Repo)</dt>
+            <dd>Direktori proyek yang dikelola oleh Git, tempat semua riwayat dan metadata disimpan.</dd>
+            
+            <dt>Commit</dt>
+            <dd>Tindakan menyimpan snapshot perubahan pada repositori. Setiap commit adalah "titik aman" yang memiliki ID unik (hash) dan pesan yang deskriptif.</dd>
+
+            <dt>Branch</dt>
+            <dd>Sebuah pointer ringan ke sebuah commit. Digunakan untuk memisahkan alur pengembangan (misalnya, <code>main</code>, <code>develop</code>, <code>feature/login</code>).</dd>
+
+            <dt>Merge</dt>
+            <dd>Proses penggabungan riwayat perubahan dari satu branch ke branch lainnya.</dd>
+            
+            <dt>Remote</dt>
+            <dd>Versi repositori yang di-hosting di server internet (seperti GitHub, GitLab, atau Bitbucket), digunakan untuk kolaborasi dan backup.</dd>
+        </dl>
+        
+        <hr>
+        
+        <h2>Perintah Umum</h3>
+        <ul>
+            <li><code>git init</code>: Membuat repositori Git baru.</li>
+            <li><code>git clone [URL]</code>: Menyalin repositori remote ke lokal.</li>
+            <li><code>git status</code>: Melihat status file (diubah, di-stage, atau tidak dilacak).</li>
+            <li><code>git push</code>: Mengirim commit lokal ke repositori remote.</li>
+            <li><code>git pull</code>: Mengambil dan menggabungkan perubahan dari repositori remote ke lokal.</li>
+        </ul>
+        
+    </div>
+</body>
+</html>
